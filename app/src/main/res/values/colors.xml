@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Space theme palette -->
+    <color name="space_dark">#0D0D1A</color>
+    <color name="card_dark">#1A1A2E</color>
+    <color name="response_card">#16213E</color>
+    <color name="alien_green">#39FF14</color>
+    <color name="star_white">#E8E8FF</color>
+    <color name="hint_color">#6B6B9A</color>
+    <color name="divider_color">#2A2A4A</color>
+    <color name="purple_accent">#7B2FBE</color>
+    <color name="purple_light">#9D4EDD</color>
+
+    <!-- System -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,104 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Background glow -->
+    <path android:fillColor="#1A2E1A"
+        android:pathData="M80,80m-70,0a70,70 0 1,0 140,0a70,70 0 1,0 -140,0" />
+
+    <!-- Antenna base -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M80,28L80,18" android:strokeColor="#39FF14" android:strokeWidth="3" />
+    <!-- Antenna ball -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M80,18m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+
+    <!-- Head -->
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M50,30 Q50,20 80,20 Q110,20 110,30 L110,65 Q110,75 80,75 Q50,75 50,65 Z" />
+
+    <!-- Eyes - big alien eyes -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M60,42m-10,0a10,14 0 1,0 20,0a10,14 0 1,0 -20,0" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M100,42m-10,0a10,14 0 1,0 20,0a10,14 0 1,0 -20,0" />
+    <!-- Pupils -->
+    <path android:fillColor="#0D1A0D"
+        android:pathData="M60,42m-5,0a5,7 0 1,0 10,0a5,7 0 1,0 -10,0" />
+    <path android:fillColor="#0D1A0D"
+        android:pathData="M100,42m-5,0a5,7 0 1,0 10,0a5,7 0 1,0 -10,0" />
+    <!-- Eye shine -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M63,37m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M103,37m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+
+    <!-- Mouth - smile -->
+    <path android:fillColor="#00000000"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M65,65 Q80,72 95,65" />
+
+    <!-- Neck -->
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="1"
+        android:pathData="M70,75L70,85L90,85L90,75Z" />
+
+    <!-- Body -->
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M45,85 Q42,85 42,88 L42,125 Q42,130 45,130 L115,130 Q118,130 118,125 L118,88 Q118,85 115,85 Z" />
+
+    <!-- Body details - chest panel -->
+    <path android:fillColor="#0D1A0D"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="1"
+        android:pathData="M58,95L102,95L102,120L58,120Z" />
+
+    <!-- Chest lights -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M65,103m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#7B2FBE"
+        android:pathData="M80,103m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M95,103m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+
+    <!-- Arms -->
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M42,90L28,90L25,118L38,118L42,110Z" />
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M118,90L132,90L135,118L122,118L118,110Z" />
+
+    <!-- Hands -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M22,118L38,118L38,125L22,125Z" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M122,118L138,118L138,125L122,125Z" />
+
+    <!-- Legs -->
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M58,130L55,148L70,148L72,130Z" />
+    <path android:fillColor="#1A3A1A"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2"
+        android:pathData="M102,130L105,148L90,148L88,130Z" />
+
+    <!-- Feet -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M50,148L75,148L75,155L50,155Z" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M85,148L110,148L110,155L85,155Z" />
+
+</vector>

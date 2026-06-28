@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.marcianoapp-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.marcianoapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-mergeDebugResources-3:/layout/activity_resposta.xml",
+        "source": "com.example.marcianoapp-main-6:/layout/activity_resposta.xml"
+    }
+]

@@ -1,0 +1,122 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Background glow gold -->
+    <path android:fillColor="#1A180D"
+        android:pathData="M80,80m-70,0a70,70 0 1,0 140,0a70,70 0 1,0 -140,0" />
+
+    <!-- Crown / Triple antenna -->
+    <path android:strokeColor="#FFD700" android:strokeWidth="2.5"
+        android:pathData="M68,30L65,16" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M65,16m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+    <path android:strokeColor="#FFD700" android:strokeWidth="3"
+        android:pathData="M80,28L80,12" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M80,12m-6,0a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+    <path android:strokeColor="#FFD700" android:strokeWidth="2.5"
+        android:pathData="M92,30L95,16" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M95,16m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+
+    <!-- Head - rounded premium look -->
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:pathData="M48,30 Q48,20 80,20 Q112,20 112,30 L112,66 Q112,78 80,78 Q48,78 48,66 Z" />
+
+    <!-- Gold trim on head -->
+    <path android:strokeColor="#FFD700" android:strokeWidth="1.5"
+        android:pathData="M52,66 Q80,74 108,66" />
+
+    <!-- Eyes - large premium -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M62,44m-11,0a11,14 0 1,0 22,0a11,14 0 1,0 -22,0" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M98,44m-11,0a11,14 0 1,0 22,0a11,14 0 1,0 -22,0" />
+    <!-- Iris -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M62,44m-6,0a6,8 0 1,0 12,0a6,8 0 1,0 -12,0" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M98,44m-6,0a6,8 0 1,0 12,0a6,8 0 1,0 -12,0" />
+    <!-- Pupil -->
+    <path android:fillColor="#0D1A0D"
+        android:pathData="M62,44m-3,0a3,4 0 1,0 6,0a3,4 0 1,0 -6,0" />
+    <path android:fillColor="#0D1A0D"
+        android:pathData="M98,44m-3,0a3,4 0 1,0 6,0a3,4 0 1,0 -6,0" />
+    <!-- Stars in eyes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M65,40m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M101,40m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+
+    <!-- Premium smile -->
+    <path android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:pathData="M64,68 Q80,78 96,68" />
+
+    <!-- Neck -->
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5"
+        android:pathData="M70,78L70,88L90,88L90,78Z" />
+
+    <!-- Body premium -->
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:pathData="M42,88 Q40,88 40,92 L40,128 Q40,133 44,133 L116,133 Q120,133 120,128 L120,92 Q120,88 118,88 Z" />
+
+    <!-- Gold chest panel -->
+    <path android:fillColor="#0D0D00"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5"
+        android:pathData="M55,96L105,96L105,128L55,128Z" />
+
+    <!-- Star emblem in chest -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M80,106L82,112L88,112L83,116L85,122L80,118L75,122L77,116L72,112L78,112Z" />
+
+    <!-- Premium lights -->
+    <path android:fillColor="#39FF14"
+        android:pathData="M60,100m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M100,100m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+
+    <!-- Arms premium -->
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M40,94L25,94L21,122L38,122L40,114Z" />
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M120,94L135,94L139,122L122,122L120,114Z" />
+
+    <!-- Hands gold -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M19,122L40,122L40,130L19,130Z" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M120,122L141,122L141,130L120,130Z" />
+
+    <!-- Legs -->
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M57,133L53,152L70,152L72,133Z" />
+    <path android:fillColor="#1A180D"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M103,133L107,152L90,152L88,133Z" />
+
+    <!-- Gold feet -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M48,152L75,152L75,160L48,160Z" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M85,152L112,152L112,160L85,160Z" />
+
+</vector>

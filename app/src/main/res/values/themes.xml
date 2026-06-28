@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MarcianoApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/alien_green</item>
+        <item name="colorPrimaryVariant">@color/purple_accent</item>
+        <item name="colorOnPrimary">@color/space_dark</item>
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="android:windowBackground">@color/space_dark</item>
+        <item name="android:statusBarColor">@color/space_dark</item>
+        <item name="android:navigationBarColor">@color/space_dark</item>
+        <item name="android:textColorPrimary">@color/star_white</item>
+    </style>
+</resources>

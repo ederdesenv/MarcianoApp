@@ -1,0 +1,125 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Background glow purple -->
+    <path android:fillColor="#1A0D2E"
+        android:pathData="M80,80m-70,0a70,70 0 1,0 140,0a70,70 0 1,0 -140,0" />
+
+    <!-- Dual antenna -->
+    <path android:strokeColor="#9D4EDD" android:strokeWidth="2.5"
+        android:pathData="M68,28L62,16" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M62,16m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+    <path android:strokeColor="#9D4EDD" android:strokeWidth="2.5"
+        android:pathData="M92,28L98,16" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M98,16m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+
+    <!-- Head - more angular/advanced -->
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M48,28 L52,20 L108,20 L112,28 L112,65 Q112,76 80,76 Q48,76 48,65 Z" />
+
+    <!-- Visor/Eyes bar -->
+    <path android:fillColor="#0D0820"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="1"
+        android:pathData="M56,35L104,35L104,58L56,58Z" />
+
+    <!-- Eye glow inside visor -->
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M62,42m-8,0a8,10 0 1,0 16,0a8,10 0 1,0 -16,0" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M98,42m-8,0a8,10 0 1,0 16,0a8,10 0 1,0 -16,0" />
+    <path android:fillColor="#E8E8FF"
+        android:pathData="M65,38m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#E8E8FF"
+        android:pathData="M101,38m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+
+    <!-- Mouth display showing "=" -->
+    <path android:fillColor="#0D0820"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="1"
+        android:pathData="M62,63L98,63L98,73L62,73Z" />
+    <path android:strokeColor="#39FF14" android:strokeWidth="2"
+        android:pathData="M67,67L93,67" />
+    <path android:strokeColor="#39FF14" android:strokeWidth="2"
+        android:pathData="M67,71L93,71" />
+
+    <!-- Neck -->
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="1"
+        android:pathData="M70,76L70,86L90,86L90,76Z" />
+
+    <!-- Body - wider, more advanced -->
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M40,86 L40,128 Q40,132 44,132 L116,132 Q120,132 120,128 L120,86 Z" />
+
+    <!-- Math panel -->
+    <path android:fillColor="#0D0820"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="1"
+        android:pathData="M52,94L108,94L108,126L52,126Z" />
+
+    <!-- Math symbols on panel -->
+    <path android:strokeColor="#39FF14" android:strokeWidth="2"
+        android:pathData="M60,104L68,104M64,100L64,108" />
+    <path android:strokeColor="#9D4EDD" android:strokeWidth="2"
+        android:pathData="M74,100L82,108M82,100L74,108" />
+    <path android:strokeColor="#39FF14" android:strokeWidth="2"
+        android:pathData="M88,100L96,100M88,108L96,108" />
+    <path android:strokeColor="#9D4EDD" android:strokeWidth="2"
+        android:pathData="M100,101L108,107" />
+    <path android:strokeColor="#39FF14" android:strokeWidth="2"
+        android:pathData="M56,116L104,116" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M60,120m-2,0a2,3 0 1,0 4,0a2,3 0 1,0 -4,0" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M70,120m-2,0a2,3 0 1,0 4,0a2,3 0 1,0 -4,0" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M80,120m-2,0a2,3 0 1,0 4,0a2,3 0 1,0 -4,0" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M90,120m-2,0a2,3 0 1,0 4,0a2,3 0 1,0 -4,0" />
+    <path android:fillColor="#39FF14"
+        android:pathData="M100,120m-2,0a2,3 0 1,0 4,0a2,3 0 1,0 -4,0" />
+
+    <!-- Arms -->
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M40,92L24,92L20,120L36,120L40,112Z" />
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M120,92L136,92L140,120L124,120L120,112Z" />
+
+    <!-- Hands -->
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M18,120L38,120L38,127L18,127Z" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M122,120L142,120L142,127L122,127Z" />
+
+    <!-- Legs -->
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M56,132L52,150L68,150L70,132Z" />
+    <path android:fillColor="#1A0D2E"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2"
+        android:pathData="M104,132L108,150L92,150L90,132Z" />
+
+    <!-- Feet -->
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M47,150L73,150L73,157L47,157Z" />
+    <path android:fillColor="#9D4EDD"
+        android:pathData="M87,150L113,150L113,157L87,157Z" />
+
+</vector>

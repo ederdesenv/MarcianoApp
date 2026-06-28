@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/layout_activity_resposta.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/layout/activity_resposta.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_bg_edittext.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/bg_edittext.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_ic_robo_avancado.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/ic_robo_avancado.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_ic_robo_premium.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/ic_robo_premium.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/anim_bounce.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/anim/bounce.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_ic_robo_basico.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/ic_robo_basico.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_bg_button_send.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/bg_button_send.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/anim_fade_in.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_bg_badge.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/drawable_bg_button_back.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/drawable/bg_button_back.xml"
+    },
+    {
+        "merged": "com.example.marcianoapp-merged_res-4:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.marcianoapp-main-6:/mipmap-hdpi/ic_launcher_round.xml"
+    }
+]
